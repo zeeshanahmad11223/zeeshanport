@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zeeshan Ahmad | Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:#fff;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+background:rgba(15,23,42,.95);
+backdrop-filter:blur(10px);
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:120px 20px;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.hero-content span{
+color:#38bdf8;
+}
+
+.hero-content p{
+font-size:20px;
+max-width:700px;
+margin:auto;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 35px;
+background:#38bdf8;
+color:#000;
+font-weight:700;
+text-decoration:none;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+section{
+padding:90px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+color:#38bdf8;
+}
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:center;
+font-size:18px;
+line-height:1.8;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+text-align:center;
+transition:.3s;
+}
+
+.skill:hover{
+transform:translateY(-8px);
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+transition:.3s;
+}
+
+.project:hover{
+transform:translateY(-8px);
+}
+
+.project h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.service{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+text-align:center;
+transition:.3s;
+}
+
+.service:hover{
+transform:translateY(-8px);
+}
+
+.github-box{
+background:#1e293b;
+padding:35px;
+border-radius:20px;
+text-align:center;
+max-width:700px;
+margin:auto;
+}
+
+.github-box i{
+font-size:60px;
+margin-bottom:15px;
+color:#38bdf8;
+}
+
+.github-box a{
+color:#38bdf8;
+font-size:20px;
+text-decoration:none;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:15px 0;
+font-size:18px;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:25px;
+}
+
+.socials{
+margin-top:15px;
+}
+
+.socials a{
+color:white;
+font-size:24px;
+margin:0 10px;
+transition:.3s;
+}
+
+.socials a:hover{
+color:#38bdf8;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:38px;
+}
+
+nav{
+display:none;
+}
+
+.section-title{
+font-size:34px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Zeeshan</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#services">Services</a>
+<a href="#github">GitHub</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+
+<h1>Hi, I'm <span>Zeeshan Ahmad</span></h1>
+
+<p>
+Professional Web Developer creating modern websites,
+portfolio websites, coaching websites, PHP projects,
+WordPress websites and result management systems.
+</p>
+
+<a href="#contact" class="btn">Hire Me</a>
+
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+
+<div class="about">
+<p>
+I'm Zeeshan Ahmad, a passionate web developer who builds
+modern, responsive and user-friendly websites. I work with
+HTML, CSS, JavaScript, PHP, MySQL and WordPress to create
+professional online experiences for businesses, students and institutions.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">
+<h3>HTML5</h3>
+</div>
+
+<div class="skill">
+<h3>CSS3</h3>
+</div>
+
+<div class="skill">
+<h3>JavaScript</h3>
+</div>
+
+<div class="skill">
+<h3>Bootstrap</h3>
+</div>
+
+<div class="skill">
+<h3>PHP</h3>
+</div>
+
+<div class="skill">
+<h3>MySQL</h3>
+</div>
+
+<div class="skill">
+<h3>WordPress</h3>
+</div>
+
+<div class="skill">
+<h3>GitHub</h3>
+</div>
+
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>BCA Result Portal</h3>
+<p>
+Result management system with admin panel, marksheet generation,
+student search and database support.
+</p>
+</div>
+
+<div class="project">
+<h3>Coaching Website</h3>
+<p>
+Responsive coaching institute website with gallery,
+WhatsApp integration and contact forms.
+</p>
+</div>
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>
+Modern personal portfolio showcasing skills,
+projects and professional profile.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="services">
+<h2 class="section-title">Services</h2>
+
+<div class="services">
+
+<div class="service">Portfolio Website</div>
+<div class="service">Business Website</div>
+<div class="service">Landing Page</div>
+<div class="service">WordPress Website</div>
+<div class="service">College Portal</div>
+<div class="service">Result Management System</div>
+
+</div>
+</section>
+
+<section id="github">
+<h2 class="section-title">My GitHub</h2>
+
+<div class="github-box">
+
+<i class="fab fa-github"></i>
+
+<h3>GitHub Profile</h3>
+
+<br>
+
+<a href="https://github.com/zeeshanahmad11223" target="_blank">
+github.com/zeeshanahmad11223
+</a>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact Me</h2>
+
+<div class="contact">
+
+<p>
+<i class="fa-solid fa-envelope"></i>
+zeeshanbaadsha554@gmail.com
+</p>
+
+<br>
+
+<a href="mailto:zeeshanbaadsha554@gmail.com" class="btn">
+Send Email
+</a>
+
+</div>
+</section>
+
+<footer>
+
+<p>© 2026 Zeeshan Ahmad | All Rights Reserved</p>
+
+<div class="socials">
+
+<a href="https://github.com/zeeshanahmad11223" target="_blank">
+<i class="fab fa-github"></i>
+</a>
+
+<a href="mailto:zeeshanbaadsha554@gmail.com">
+<i class="fa-solid fa-envelope"></i>
+</a>
+
+</div>
+
+</footer>
+
+</body>
+</html>
